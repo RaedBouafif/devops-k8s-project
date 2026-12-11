@@ -1,0 +1,9 @@
+target/
+dist/
+node_modules/
+.idea/
+.vscode/
+*.log
+setup.ps1
+corp-ca.crt
+fix-ca.ps1
